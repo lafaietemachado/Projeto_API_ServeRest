@@ -1,0 +1,20 @@
+/** Mensagens de negócio da API, centralizadas para facilitar manutenção. */
+export const MSG = {
+  cadastroOk: 'Cadastro realizado com sucesso',
+  alteracaoOk: 'Registro alterado com sucesso',
+  exclusaoOk: 'Registro excluído com sucesso',
+  nenhumExcluido: 'Nenhum registro excluído',
+  emailEmUso: 'Este email já está sendo usado',
+  usuarioNaoEncontrado: 'Usuário não encontrado',
+  loginOk: 'Login realizado com sucesso',
+  loginInvalido: 'Email e/ou senha inválidos',
+  tokenInvalido: 'Token de acesso ausente, inválido, expirado ou usuário do token não existe mais',
+  somenteAdmin: 'Rota exclusiva para administradores',
+  produtoDuplicado: 'Já existe produto com esse nome',
+  produtoNaoEncontrado: 'Produto não encontrado',
+  produtoEmCarrinho: 'Não é permitido excluir produto que faz parte de carrinho',
+  usuarioComCarrinho: 'Não é permitido excluir usuário com carrinho cadastrado',
+  maisDeUmCarrinho: 'Não é permitido ter mais de 1 carrinho',
+  estoqueInsuficiente: 'Produto não possui quantidade suficiente',
+  estoqueReabastecido: 'Estoque dos produtos reabastecido',
+} as const;

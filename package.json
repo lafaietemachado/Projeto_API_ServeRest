@@ -1,0 +1,26 @@
+{
+  "name": "projeto-api-serverest",
+  "version": "1.0.0",
+  "description": "Testes automatizados de API REST (ServeRest) com Playwright + TypeScript, testes de contrato e CI",
+  "scripts": {
+    "test": "playwright test",
+    "test:usuarios": "playwright test tests/usuarios.spec.ts",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:produtos": "playwright test tests/produtos.spec.ts",
+    "test:carrinhos": "playwright test tests/carrinhos.spec.ts",
+    "test:online": "BASE_URL=https://serverest.dev playwright test",
+    "report": "playwright show-report",
+    "lint:types": "tsc --noEmit",
+    "api:local": "serverest --nodoc"
+  },
+  "author": "Lafaiete Rodrigues Machado",
+  "license": "MIT",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "serverest": "^3.5.1",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}
